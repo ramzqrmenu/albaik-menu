@@ -1,5 +1,6 @@
 // ALBAIK (البيك) — QR menü konsepti (v2). Gerçek zincir, resmi bağlantı yok.
-// Ürün adı, açıklama ve fiyat kaynağı: Ninja teslimat menüsü (23.12.2026). Uydurma fiyat yok; adres ve puan bilinmediği için yazılmadı.
+// Ürün adı, açıklama ve fiyat kaynağı: Ninja teslimat menüsü (23.12.2026). Uydurma fiyat yok.
+// Telefon, adres, saat ve puan: Google Maps (26.12.2026), Riyad'da en çok yorumu olan şube.
 // Logo, renk ve font: brands/albaik/site/ (markanın kendi sitesinden doğrulandı). Ürün görselleri: Google Flow, referans markanın kendi ürün fotoğrafları.
 // Düzen: sq/ = 600 px, sq/t/ = 320 px, hepsi aynı zemin + daire. QR menü: qr.html?b=albaik (sadece Arapça)
 // Ürün: [ad, fiyat, null, görsel, açıklama, kalori]
@@ -12,7 +13,7 @@ window.BRAND = {
   currency: { ar: "ر.س", symbol: "sar", decimals: 2 },
   colors: {"bg": "#fff8ea", "fg": "#1d1d1b", "ink": "#1d1d1b", "muted": "#6b625a", "accent": "#cf3437", "accent2": "#fff3d6", "line": "rgba(29,29,27,.1)"},
   fonts: {},
-  contact: {"phone": "800 244 2245"},
+  contact: {"phone": "800 244 2245", "address": {"ar": "ظهرة لبن، الرياض 13782"}, "mapsUrl": "https://maps.google.com/?cid=15143871375666776935", "rating": {"score": "4.3", "count": 24555}, "hours": {"ar": [["السبت – الأربعاء", "9:00 ص – 3:00 ص"], ["الخميس والجمعة", "9:00 ص – 3:30 ص"]]}},
   menu: {
     "c0": [
       ["بيج بيك", 17.5, null, "bigbaik.webp", {"ar": "شريحة صدر دجاج كبير مع سلطة ملفوف والخيار المخلل وصلصة البيك المميّزة"}],
@@ -53,13 +54,13 @@ window.BRAND = {
     ]
   },
   qr: {
-    theme: "clean", defaultView: "list", hideCount: true,
+    theme: "clean", feedback: {}, defaultView: "list", hideCount: true,
     imgDir: "sq/", thumbDir: "sq/t/",
     cover: "cover-qr.webp", coverRatio: "1/1",
     logo: "site/logo-ar.webp",
     title: {"ar": "البيك"},
     subtitle: {"ar": "دجاج مقرمش · من 1974"},
-    note: {"ar": "الأسعار كما ظهرت في تطبيق نينجا للتوصيل، ديسمبر 2026، وقد تختلف في الفروع. · تصميم تجريبي غير رسمي · الصور مولّدة بالذكاء الاصطناعي"},
+    note: {"ar": "الأسعار كما ظهرت في تطبيق نينجا للتوصيل، ديسمبر 2026، وقد تختلف في الفروع. · العنوان والتقييم من خرائط Google لأحد فروع الرياض. · تصميم تجريبي غير رسمي · الصور مولّدة بالذكاء الاصطناعي"},
     cats: [
       {"ar": "ساندويتشات الدجاج", "from": ["c0"], "icon": "bigbaik.webp"},
       {"ar": "المشوي والشاورما", "from": ["c1"], "icon": "supergrill.webp"},
